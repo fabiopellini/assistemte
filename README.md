@@ -1,0 +1,2 @@
+# assistemte
+assistente ollama
